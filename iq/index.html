@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>15분 IQ 테스트</title>
+<meta name="claude:search" content="A timed 15-question reasoning test: numbers, figures and logic, five each. A person first guesses their IQ on a crowd of 100 little people shaped like a bell curve, takes the test, then gets a report comparing guess and estimate, with area scores and worked answers. Korean or English follows the device language. Bold cobalt blue with coral. Also known as an IQ quiz or brain test.">
+<meta name="description" content="먼저 내 IQ를 예상하고 15문항으로 확인하세요. 무료, 가입 없음.">
+<meta property="og:title" content="100명 중 나는 몇 번째일까?"><meta property="og:description" content="15분 IQ 테스트. 무료, 가입 없음."><meta property="og:image" content="https://kimdoyeop1.github.io/iq/og.png"><meta property="og:url" content="https://kimdoyeop1.github.io/iq/"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10152f,#eef0ff);--soft:light-dark(#edf0ff,#1a2152);--red:light-dark(#1f3df5,#8c9dff);--line:light-dark(#c5cdfb,#38427f);--dim:light-dark(#555c7d,#aab1d8);--co:#ff6242;--blue:#1f3df5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1{font-size:clamp(38px,8.5vw,68px);line-height:1.08;margin:0;font-weight:800;letter-spacing:-.03em;text-wrap:balance}h2{font-size:clamp(26px,4.5vw,38px);line-height:1.2;margin:0;font-weight:800;letter-spacing:-.02em;text-wrap:balance}h3{font-size:19px;margin:0 0 4px}p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:none;padding:8px 18px}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--co);outline-offset:3px}button:disabled{opacity:.4;cursor:default}
+.go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.big{background:var(--co);color:#1a0701;border:0;font-size:20px;font-weight:800;padding:15px 38px;border-radius:14px}
+.wrap{max-width:1040px;margin:auto;padding:0 max(5vw,16px)}.sec{padding-block:clamp(48px,8vw,88px)}.tint{background:var(--soft)}
+.small{font-size:14px;color:var(--dim)}svg{display:block;width:100%;height:auto}
+.blue{background:var(--blue);color:#fff}
+.hero{padding-block:18px 52px}.hero nav,.res nav{display:flex;justify-content:space-between;align-items:center;font-weight:800;margin-bottom:clamp(24px,5vw,48px)}.blue nav button{border-color:#ffffff80;font-weight:500}
+.lead{font-size:clamp(17px,2.4vw,20px);margin-top:14px;max-width:34em}
+.crowd{margin:22px 0 0}.blue text,.rep text{font:700 25px Pretendard,sans-serif;fill:#fff}
+.priv{font-size:14px;margin-top:4px;color:#dfe4ff}.guess{display:grid;gap:10px;margin-top:8px}.guess output{font-size:clamp(20px,3.4vw,26px);font-weight:700;line-height:1.35;min-height:2.7em;margin-bottom:18px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--co);cursor:pointer}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:32px;margin-top:32px}.three .pic{height:132px;display:grid;place-items:center;background:var(--soft);border-radius:14px;margin-bottom:14px;font-size:27px;font-weight:800;color:var(--red)}.three svg{width:92px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px;align-items:center}
+.rep{background:var(--blue);color:#fff;border-radius:20px;padding:26px;box-shadow:0 18px 44px #10152f38}.rep .hd{display:flex;justify-content:space-between;gap:12px;font-weight:700}.rep strong,.res strong{display:block;font-size:clamp(54px,12vw,92px);line-height:1.05;font-weight:800;letter-spacing:-.04em}.rep svg{margin-block:14px}.rep .ar i{background:#ffffff30}.rep .ar b{background:#fff}
+.tags{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}.tags b{display:block}
+table{width:100%;border-collapse:collapse;margin-top:24px}td,th{text-align:start;padding:12px 8px 12px 0;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:end}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:18px}details p{padding-bottom:18px;max-width:42em}
+footer{padding-block:28px;font-size:14px;color:var(--dim)}
+.mat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:300px;margin:18px 0}.mat.row{grid-template-columns:repeat(5,1fr);max-width:480px}
+.mat>*{border:1px solid var(--line);border-radius:8px;aspect-ratio:1;display:grid;place-items:center;font-size:28px;font-weight:800;color:var(--co)}.mat svg{color:var(--ink)}
+.one{max-width:170px;margin:14px 0;border:1px solid var(--line);border-radius:8px}
+.opts{display:grid;gap:8px;margin:20px 0}.opts.fig{grid-template-columns:repeat(5,1fr)}
+.opts button{display:flex;gap:14px;align-items:center;text-align:start;padding:9px 14px}.opts.fig button{flex-direction:column;padding:8px 4px;gap:8px}
+.b{flex:none;width:22px;height:32px;border:1.5px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;font-size:13px;line-height:1}
+.on .b{background:var(--red);border-color:var(--red);color:var(--red)}.opts .on{background:var(--soft);border-color:var(--red)}
+.top{position:sticky;top:0;background:var(--soft);z-index:2;padding-block:10px}.top .wrap{display:grid;gap:8px}.barr{display:flex;justify-content:space-between;font-weight:800;font-size:18px}
+.omr{display:grid;grid-template-columns:repeat(15,1fr);gap:2px}.omr button{padding:0;border:0;display:grid;place-items:center;border-radius:0}.omr .cur{border-bottom:3px solid var(--co)}
+.q{padding-block:28px 40px;max-width:720px}.q h2,.det h3{font-size:22px;line-height:1.45;font-weight:600;letter-spacing:0;text-wrap:wrap}.act{display:flex;gap:10px;flex-wrap:wrap}
+.rule{display:grid;gap:6px;margin:16px 0;padding:14px 18px;background:var(--soft);border-radius:10px}
+.res{padding-block:18px 44px}.verdict{font-size:clamp(20px,3.4vw,26px);font-weight:700;line-height:1.35;margin-top:10px}.res .small{color:#dfe4ff;margin-top:10px}
+.ar{display:grid;grid-template-columns:4.5em 1fr 2.5em;gap:12px;align-items:center;margin:10px 0}.ar i{display:block;height:16px;background:var(--soft);border-radius:8px;overflow:hidden}.ar b{display:block;height:100%;background:var(--red)}
+.det{margin-top:24px}.det article{border-top:1px solid var(--line);padding:18px 0}
+@media(max-width:480px){.omr .b{width:18px;height:26px}}
+</style></head><body><main id="app"></main>
+<script id="core">
+const deg=Math.PI/180,sv=(s,v='0 0 100 100')=>`<svg viewBox="${v}" fill="none" stroke="currentColor" stroke-width="6" aria-hidden="true">${s}</svg>`;
+const arrow=a=>sv(`<g transform="rotate(${a} 50 50)"><path d="M50 82V22M30 42L50 20L70 42"/></g>`);
+const shp=(s,f)=>{const st=`fill="${f==0?'none':f==1?'currentColor':'none'}" stroke-width="5"`,p=['<circle cx="50" cy="50" r="28" ','<path d="M50 20L80 74H20Z" ','<path d="M24 24H76V76H24Z" '][s];return sv(p+st+'/>'+(f==2?'<circle cx="50" cy="55" r="7" fill="currentColor" stroke="none"/>':''))};
+const SEG={t:'M20 20H80',b:'M20 80H80',l:'M20 20V80',r:'M80 20V80',x:'M20 20L80 80',y:'M80 20L20 80'},segs=s=>sv(`<path stroke-linecap="round" d="${[...s].map(k=>SEG[k]).join('')}"/>`);
+const P=[[0,0],[1,0],[2,0],[2,1],[2,2],[1,2],[0,2],[0,1]],dots=(b,w)=>sv(`<path stroke-width="2" opacity=".55" d="M5 5H95V95H5ZM35 5V95M65 5V95M5 35H95M5 65H95"/><circle cx="${20+30*P[b][0]}" cy="${20+30*P[b][1]}" r="10" fill="currentColor" stroke="none"/><circle cx="${20+30*P[w][0]}" cy="${20+30*P[w][1]}" r="8" stroke-width="4"/>`);
+const norm=c=>{const r=Math.min(...c.map(p=>p[0])),k=Math.min(...c.map(p=>p[1]));return c.map(p=>[p[0]-r,p[1]-k]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])};
+const rot=(c,n)=>{for(;n--;)c=c.map(([r,k])=>[k,-r]);return norm(c)},mir=c=>norm(c.map(([r,k])=>[r,-k]));
+const poly=c=>{const h=Math.max(...c.map(p=>p[0]))+1,w=Math.max(...c.map(p=>p[1]))+1;return sv(c.map(([r,k])=>`<rect x="${50-w*10+k*20}" y="${50-h*10+r*20}" width="20" height="20" fill="currentColor" fill-opacity=".18" stroke-width="3"/>`).join(''))};
+const F=[[0,0],[1,0],[1,1],[1,2],[2,2],[2,3]],G=[[0,0],[1,0],[1,1],[1,2],[2,2],[1,3]];
+const S5=[mir(F),rot(F,3),rot(mir(F),1),rot(G,1),rot(mir(F),2)];
+const mat=a=>`<div class="mat">${a.map(x=>`<div>${x||'?'}</div>`).join('')}<div>?</div></div>`,row=a=>`<div class="mat row">${a.map(x=>`<div>${x}</div>`).join('')}<div>?</div></div>`;
+const g9=f=>[0,1,2,3,4,5,6,7].map(i=>f(i/3|0,i%3));
+const same=a=>({ko:a,en:a});
+// k: 영역, b: 가정 난이도(0=보통), a: 정답 번호(0부터)
+const Q=[
+{k:0,b:-1.2,a:2,ko:'다음 수열에서 물음표에 들어갈 수는?',en:'Which number replaces the question mark?',x:same('<div class="rule"><b>3, 7, 15, 31, 63, ?</b></div>'),o:same(['95','125','127','129','191']),eko:'앞의 수에 2를 곱하고 1을 더합니다. 63×2+1=127',een:'Double the previous number and add 1: 63×2+1=127'},
+{k:1,b:-1,a:4,fig:1,ko:'규칙에 따라 빈칸에 들어갈 그림은?',en:'Which figure completes the pattern?',x:same(mat(g9((r,c)=>arrow(90*c+45*r)))),o:same([0,45,90,180,270].map(arrow)),eko:'오른쪽으로 갈 때마다 시계 방향 90°, 아래로 갈 때마다 45° 돕니다.',een:'The arrow turns 90° clockwise per column and 45° per row.'},
+{k:2,b:-1,a:3,ko:'모든 설계자는 꼼꼼하다. 꼼꼼한 사람은 아무도 지각하지 않는다. 반드시 참인 것은?',en:'All designers are careful. No careful person is ever late. What must be true?',o:{ko:['꼼꼼한 사람은 모두 설계자다','지각하지 않는 사람은 설계자다','어떤 설계자는 지각한다','지각하는 사람은 설계자가 아니다','설계자가 아니면 지각한다'],en:['Every careful person is a designer','Anyone who is never late is a designer','Some designers are late','Anyone who is late is not a designer','Anyone who is not a designer is late']},eko:'설계자 → 꼼꼼함 → 지각하지 않음. 이것을 뒤집으면 지각하는 사람은 설계자가 아닙니다.',een:'Designer → careful → never late. Reversed: anyone late is not a designer.'},
+{k:0,b:-.6,a:1,ko:'어떤 일을 A 혼자 하면 6일, B 혼자 하면 12일 걸린다. 둘이 함께 하면 며칠 걸리는가?',en:'A finishes a job alone in 6 days, B in 12 days. How long do they take together?',o:{ko:['3일','4일','5일','8일','9일'],en:['3 days','4 days','5 days','8 days','9 days']},eko:'하루에 1/6+1/12=1/4을 하므로 4일입니다.',een:'Per day they do 1/6+1/12=1/4, so 4 days.'},
+{k:1,b:-.3,a:2,fig:1,ko:'규칙에 따라 빈칸에 들어갈 그림은?',en:'Which figure completes the pattern?',x:same(mat(g9((r,c)=>shp((r+c)%3,(r+2*c)%3)))),o:same([shp(1,1),shp(0,0),shp(1,0),shp(2,0),shp(1,2)]),eko:'가로줄과 세로줄마다 세 모양과 세 가지 속(빈 것, 채운 것, 점)이 한 번씩 나옵니다.',een:'Each row and column has every shape and every fill (empty, solid, dot) once.'},
+{k:2,b:-.4,a:2,ko:'A~E 다섯 명이 달리기를 했다. E는 A보다 먼저 들어왔다. C는 A 바로 다음에 들어왔다. A는 B보다 먼저 들어왔다. D는 꼴찌다. 3등은 누구인가?',en:'Five people, A to E, ran a race. E finished before A. C finished right after A. A finished before B. D was last. Who was third?',o:same(['A','B','C','D','E']),eko:'순서는 E, A, C, B, D입니다.',een:'The order is E, A, C, B, D.'},
+{k:0,b:-.3,a:0,ko:'정가를 20% 올린 뒤 그 가격에서 20% 할인했다. 처음 정가와 비교하면?',en:'A price is raised 20%, then the new price is cut 20%. Compared with the original it is…',o:{ko:['4% 싸다','2% 싸다','같다','2% 비싸다','4% 비싸다'],en:['4% lower','2% lower','the same','2% higher','4% higher']},eko:'1.2×0.8=0.96이므로 4% 싸집니다.',een:'1.2×0.8=0.96, so 4% lower.'},
+{k:1,b:.2,a:4,fig:1,ko:'다섯 번째에 올 그림은?',en:'Which figure comes fifth?',x:same(row([[0,5],[1,3],[2,1],[3,7]].map(p=>dots(...p)))),o:same([[4,7],[5,4],[4,3],[3,5],[4,5]].map(p=>dots(...p))),eko:'검은 점은 테두리를 시계 방향으로 한 칸, 흰 점은 반대로 두 칸씩 움직입니다.',een:'The black dot moves one step clockwise around the edge, the white dot two steps the other way.'},
+{k:2,b:-.2,a:1,ko:'기호는 글자를 정해진 방식으로 바꾼다. MPTX에 ★과 ●을 차례로 적용하면?',en:'Each symbol changes the letters in a fixed way. Apply ★ and then ● to MPTX.',x:same('<div class="rule"><b>ABCD → ★ → DCBA</b><b>FGKL → ● → GHLM</b></div>'),o:same(['NQUY','YUQN','WSOL','XTPM','YUNQ']),eko:'★은 순서 뒤집기, ●은 다음 알파벳으로 바꾸기입니다. MPTX → XTPM → YUQN',een:'★ reverses the order, ● moves each letter forward by one: MPTX → XTPM → YUQN'},
+{k:0,b:.3,a:3,ko:'농도 8% 소금물 300g에 물을 더 넣어 5%로 만들려고 한다. 물은 몇 g 필요한가?',en:'How much water turns 300 g of 8% salt water into 5% salt water?',o:same(['120 g','150 g','160 g','180 g','200 g']),eko:'소금은 24g입니다. 24÷0.05=480g이 되어야 하므로 물 180g을 넣습니다.',een:'There are 24 g of salt. 24÷0.05=480 g in total, so add 180 g.'},
+{k:1,b:.5,a:1,fig:1,ko:'아래 도형을 뒤집지 않고 돌리기만 해서 만들 수 있는 것은?',en:'Which one is the figure below, rotated but not flipped?',x:same(`<div class="one">${poly(norm(F))}</div>`),o:same(S5.map(poly)),eko:'시계 방향으로 270° 돌린 모양입니다. 나머지는 뒤집혔거나 한 칸의 위치가 다릅니다.',een:'It is turned 270° clockwise. The others are flipped or have one square moved.'},
+{k:2,b:.5,a:3,ko:'A~D 중 한 명이 컵을 깼고, 한 명만 진실을 말한다. A: “B가 깼다.” B: “C가 깼다.” C: “B의 말은 거짓이다.” D: “나는 안 깼다.” 컵을 깬 사람은?',en:'One of A to D broke the cup, and only one of them tells the truth. A: “B did it.” B: “C did it.” C: “B is lying.” D: “I didn’t.” Who broke it?',o:{ko:['A','B','C','D','알 수 없다'],en:['A','B','C','D','Cannot be known']},eko:'D가 깼다고 하면 A, B, D가 거짓이고 C만 진실입니다. 다른 경우는 진실이 두 명 이상입니다.',een:'If D did it, only C is truthful. Every other case has at least two truthful people.'},
+{k:0,b:.6,a:3,ko:'빨간 공 3개와 파란 공 2개가 든 주머니에서 공 2개를 동시에 꺼낸다. 두 공의 색이 다를 확률은?',en:'A bag holds 3 red and 2 blue balls. Two are drawn together. What is the chance their colours differ?',o:same(['3/10','2/5','1/2','3/5','3/4']),eko:'전체 10가지 중 색이 다른 경우는 3×2=6가지이므로 3/5입니다.',een:'Of 10 possible pairs, 3×2=6 differ in colour: 3/5.'},
+{k:1,b:.7,a:0,fig:1,ko:'가로줄의 규칙에 따라 빈칸에 들어갈 그림은?',en:'Following the rule along each row, which figure is missing?',x:same(mat(['tlx','lb','txb','ryt','yb','rtb','lrx','ryb'].map(segs))),o:same(['lxyb','lrxyb','r','lxy','lyb'].map(segs)),eko:'앞의 두 그림을 겹쳐 양쪽에 다 있는 선을 지우면 세 번째 그림이 됩니다.',een:'Overlay the first two figures and erase the lines they share.'},
+{k:2,b:.8,a:4,ko:'A~F 여섯 명이 원탁에 같은 간격으로 앉았다. A와 D는 마주 본다. B는 A의 옆자리다. E는 B의 옆자리다. C는 D의 옆자리가 아니다. B와 마주 보는 사람은?',en:'Six people, A to F, sit evenly around a round table. A faces D. B sits next to A. E sits next to B. C does not sit next to D. Who faces B?',o:same(['A','C','D','E','F']),eko:'차례대로 A, B, E, D, F, C입니다. B의 맞은편은 F입니다.',een:'Around the table: A, B, E, D, F, C. F faces B.'}];
+// 문항 난이도 가정으로 능력 추정(3PL, 사전분포 평균 100·표준편차 15)
+function score(ans){let W=0,M=0,V=0;for(let t=-4;t<=4;t+=.05){let w=Math.exp(-t*t/2);Q.forEach((q,i)=>{const p=.2+.8/(1+Math.exp(-1.7*(t-q.b)));w*=ans[i]===q.a?p:1-p});W+=w;M+=w*t;V+=w*t*t}M/=W;const s=Math.sqrt(V/W-M*M);return[Math.round(100+15*(M-s)),Math.round(100+15*(M+s))]}
+// IQ 눈금 정의(평균 100, 표준편차 15)에 따른 100명 분포. CNT는 5점 간격 인원을 좌우 대칭으로 반올림한 값
+const cdf=x=>{const z=(x-100)/15,t=1/(1+.3275911*Math.abs(z)/Math.SQRT2),e=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-(z*z)/2);return z<0?(1-e)/2:(1+e)/2};
+const BIN=[...Array(17)].map((_,i)=>60+i*5),CNT=[1,1,2,3,5,8,11,12,14,12,11,8,5,3,2,1,1];
+const crowd=(hot,mark,label)=>{const H=Math.max(...CNT)*31+54;let s='';BIN.forEach((x,i)=>{for(let j=0;j<Math.max(CNT[i],x===mark?1:0);j++){const me=x===mark&&j===Math.max(CNT[i],1)-1,X=i*58+29,Y=H-62-j*31,f=me||hot(x)?'#ff6242':'#ffffff';s+=`<g fill="${f}" opacity="${me||hot(x)?1:.5}"><circle cx="${X}" cy="${Y}" r="9"/><path d="M${X-17} ${Y+23}a17 13 0 0 1 34 0z"/></g>`;if(me)s+=`<path d="M${X} ${Y-14}l-9 -13h18z" fill="#fff"/><text x="${Math.min(900,Math.max(80,X))}" y="${Y-36}" text-anchor="middle">${label}</text>`}if(i%2==0)s+=`<text x="${i*58+29}" y="${H-8}" text-anchor="middle">${x}</text>`});return`<svg viewBox="0 -50 986 ${H+50}" role="img" aria-label="IQ 60-140">${s}</svg>`};
+</script>
+<script>{
+const T={ko:{t:'15분 IQ 테스트',h:'100명 중 나는 몇 번째일까?',l:'먼저 내 IQ를 예상해 보세요. 15분 뒤에 결과와 비교해 드립니다.',me:'나?',gl:'내 예상 IQ',gt:(g,n)=>`예상 IQ ${g}<br>100명 중 약 ${n}번째`,s:'진짜 확인하기',free:'무료 · 15문항 · 가입 없음',priv:'난이도를 맞추기 위해 고른 답, 예상 IQ, 걸린 시간, 언어를 이름 없이 저장합니다.',
+h2:'대기업 적성검사처럼, 세 가지를 봅니다',k:['수리','도형','추리'],kd:['수열, 농도, 확률을 빠르고 정확하게 계산합니다.','그림의 규칙을 찾고 머릿속에서 도형을 돌립니다.','흩어진 조건을 이어 하나뿐인 답을 찾습니다.'],
+h3:'끝나면 이런 결과를 받습니다',ex:'예시 결과',tg:[['예상과 실제 비교','내가 찍은 IQ와 추정 결과를 나란히 보여줍니다.'],['영역별 강점','수리, 도형, 추리 가운데 무엇이 강한지 봅니다.'],['15문항 전체 풀이','틀린 문제는 왜 틀렸는지까지 확인합니다.']],
+h4:'IQ 숫자는 이런 뜻입니다',th:['IQ','100명 중'],h5:'자주 묻는 질문',
+fq:[['정말 무료인가요?','네. 응시, 추정 IQ, 문항별 풀이까지 모두 무료입니다. 카드나 이메일을 입력하지 않습니다.'],['점수는 얼마나 정확한가요?','재미로 보는 추정치입니다. 아직 실제 응시자 통계가 아니라 문항 난이도를 가정해 계산합니다. 그래서 숫자 하나가 아니라 범위로 보여드립니다.'],['병원이나 멘사의 검사와 같나요?','아닙니다. 어떤 기관과도 관련이 없으며, 진단이나 가입 자료로 쓸 수 없습니다.'],['무엇을 저장하나요?','고른 답, 예상 IQ, 걸린 시간, 언어, 들어온 링크 종류를 저장합니다. 이름, 이메일, 연락처는 묻지도 저장하지도 않아 누구의 기록인지 알 수 없습니다.'],['중간에 나가면 어떻게 되나요?','이어서 풀 수 없습니다. 15분 동안 집중할 수 있을 때 시작하세요.']],
+end:'예상이 맞는지 볼까요?',ft:'운영: 루틴엔진. 공식 지능검사를 대신하지 않습니다.',p:'이전',n:'다음',e:'제출하고 결과 보기',left:'안 푼 문항',r:'추정 IQ',rn:'실제 응시자 통계가 아니라 문항 난이도를 가정한 임시 기준입니다.',my:'내 예상',v:[g=>`예상한 ${g}보다 높게 나왔습니다.`,g=>`예상한 ${g}, 거의 맞혔습니다.`,g=>`예상한 ${g}보다 낮게 나왔습니다.`],best:k=>`가장 강한 영역은 ${k}입니다.`,c:'맞힌 문항',tm:'걸린 시간',d:'문항별 풀이 보기',hd:'풀이 접기',cp:'친구에게 보낼 문구 복사',cd:'복사했습니다',cf:'복사하지 못했습니다',a:'다시 풀기',y:'내 답',an:'정답',nb:'미응답',sh:(r,g)=>`IQ ${g}일 줄 알았는데 결과는 ${r[0]}~${r[1]}. 너는 몇 나와? (15분 IQ 테스트)`,o:'English',ms:(m,s)=>`${m}분 ${s}초`},
+en:{t:'15-minute IQ test',h:'Where do you stand among 100 people?',l:'Guess your IQ first. In 15 minutes, see how close you were.',me:'You?',gl:'Your guess',gt:(g,n)=>`Your guess: IQ ${g}<br>About number ${n} out of 100`,s:'Find out',free:'Free · 15 questions · No sign-up',priv:'To tune difficulty we store your answers, guess, time and language, without your name.',
+h2:'Three skills, the way big employers test them',k:['Numbers','Figures','Logic'],kd:['Work out sequences, mixtures and odds, fast and exact.','Spot the rule in a pattern and turn shapes in your head.','Join scattered clues until only one answer is left.'],
+h3:'What you get at the end',ex:'Sample result',tg:[['Guess against result','See your own guess next to the estimate.'],['Your strongest skill','Compare numbers, figures and logic.'],['All 15 worked answers','See why each wrong answer was wrong.']],
+h4:'What an IQ number means',th:['IQ','Out of 100 people'],h5:'Common questions',
+fq:[['Is it really free?','Yes. The test, the estimate and every worked answer are free. No card and no email.'],['How accurate is the score?','It is an estimate for fun. It rests on assumed question difficulty, not yet on data from real test takers, so you get a range and not a single number.'],['Is this the same as a clinical or Mensa test?','No. It is not connected to any organisation and cannot be used for a diagnosis or an application.'],['What do you store?','Your answers, guess, time, language and which link you came from. We never ask for or store a name, email or phone number, so we cannot tell whose record it is.'],['What if I leave halfway?','You cannot resume. Start when you have 15 quiet minutes.']],
+end:'Was your guess right?',ft:'Run by Routine Engine. Not a substitute for a formal intelligence test.',p:'Back',n:'Next',e:'Submit and see result',left:'Unanswered',r:'Estimated IQ',rn:'A provisional scale based on assumed question difficulty, not on data from real test takers.',my:'Your guess',v:[g=>`Higher than your guess of ${g}.`,g=>`You guessed ${g}. Almost spot on.`,g=>`Lower than your guess of ${g}.`],best:k=>`Your strongest area: ${k.toLowerCase()}.`,c:'Correct',tm:'Time',d:'Show worked answers',hd:'Hide worked answers',cp:'Copy a message for a friend',cd:'Copied',cf:'Could not copy',a:'Try again',y:'Yours',an:'Answer',nb:'none',sh:(r,g)=>`I guessed IQ ${g} and got ${r[0]}–${r[1]}. What would you get? (15-minute IQ test)`,o:'한국어',ms:(m,s)=>`${m} min ${s} s`}};
+const app=document.getElementById('app'),$=i=>document.getElementById(i);let saved;try{saved=localStorage.getItem('iq-lang')}catch{}
+const S={v:'home',i:0,a:Array(15).fill(null),end:0,used:0,g:115,d:false,L:saved||((navigator.language||'').toLowerCase().startsWith('ko')?'ko':'en')};
+// 익명 기록: 실제 주소에서만 보내고, 실패해도 테스트는 그대로 진행
+const LIVE=location.hostname==='kimdoyeop1.github.io',src=(new URLSearchParams(location.search).get('s')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,20);let run=LIVE&&crypto.randomUUID();
+const log=(kind,x)=>{if(LIVE)fetch('https://hulzkkirabsifarlxztl.supabase.co/rest/v1/iq_events',{method:'POST',keepalive:true,headers:{apikey:'sb_publishable_mjxBtCRFCrGAiIOcdr6Lng_ERNLjOz_','Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({run,kind,lang:S.L,src,...x})}).catch(()=>{})};
+const rank=g=>Math.min(100,Math.max(1,Math.round(100*(1-cdf(g)))));
+const opts=(o,on,fig,act)=>`<div class="opts ${fig?'fig':''}">${o.map((x,j)=>`<button data-${act}="${j}" aria-pressed="${on===j}" ${fig?`aria-label="${j+1}"`:''} class="${on===j?'on':''}"><span class="b">${j+1}</span>${fig?x:`<span>${x}</span>`}</button>`).join('')}</div>`;
+const bars=(t,m)=>t.k.map((k,j)=>`<div class="ar"><span>${k}</span><i><b style="width:${m[j]*20}%"></b></i><span>${m[j]}/5</span></div>`).join('');
+const verdict=(t,r,g)=>t.v[g<r[0]?0:g>r[1]?2:1](g);
+const clock=()=>{const s=Math.max(0,Math.ceil((S.end-Date.now())/1000));return`${s/60|0}:${String(s%60).padStart(2,'0')}`};
+const setGuess=()=>{const t=T[S.L];$('crowd').innerHTML=crowd(()=>false,S.g,t.me);$('gout').innerHTML=t.gt(S.g,rank(S.g))};
+const nav=t=>`<nav><span>${t.t}</span><button id="lang">${t.o}</button></nav>`;
+const home=t=>`<div class="blue hero"><div class="wrap">${nav(t)}<h1>${t.h}</h1><p class="lead">${t.l}</p><div class="crowd" id="crowd"></div><div class="guess"><input type="range" id="g" min="70" max="140" step="5" value="${S.g}" aria-label="${t.gl}"><output id="gout" for="g"></output></div><button class="big" data-start="1">${t.s}</button><p style="margin-top:12px">${t.free}</p><p class="priv">${t.priv}</p></div></div>
+<div class="wrap sec"><h2>${t.h2}</h2><div class="three">${[`<span>3, 7, 15, 31, ?</span>`,segs('ryt'),`<span>E → A → C → ?</span>`].map((p,j)=>`<div><div class="pic">${p}</div><h3>${t.k[j]}</h3><p>${t.kd[j]}</p></div>`).join('')}</div></div>
+<div class="tint"><div class="wrap sec two"><div><h2>${t.h3}</h2><ul class="tags">${t.tg.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join('')}</ul></div><div class="rep"><div class="hd"><span>${t.r}</span><span>${t.ex}</span></div><strong>104~116</strong><p>${verdict(t,[104,116],120)}</p>${crowd(x=>x>=104&&x<=116,120,t.my)}${bars(t,[4,3,5])}</div></div></div>
+<div class="wrap sec two" style="align-items:start"><div><h2>${t.h4}</h2><table><tr><th>${t.th[0]}</th><th>${t.th[1]}</th></tr>${[[130,999],[115,130],[100,115],[85,100],[70,85],[0,70]].map(([a,b])=>`<tr><td>${b>900?'130+':a?`${a}~${b}`:'~70'}</td><td>${Math.round(100*((b>900?1:cdf(b))-(a?cdf(a):0)))}</td></tr>`).join('')}</table></div><div><h2>${t.h5}</h2>${t.fq.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('')}</div></div>
+<div class="blue"><div class="wrap sec"><h2>${t.end}</h2><button class="big" data-start="1" style="margin-top:22px">${t.s}</button></div></div><footer><div class="wrap">${t.ft}</div></footer>`;
+const test=t=>{const q=Q[S.i],n=S.a.filter(x=>x===null).length;return`<div class="top"><div class="wrap"><div class="barr"><span>${t.k[q.k]} ${S.i+1}/15</span><span id="clock">${clock()}</span></div><div class="omr">${S.a.map((x,j)=>`<button data-q="${j}" aria-label="${j+1}" class="${x!==null?'on':''} ${j===S.i?'cur':''}"><span class="b">${j+1}</span></button>`).join('')}</div></div></div><div class="wrap"><section class="q"><h2>${q[S.L]}</h2>${q.x?q.x[S.L]:''}${opts(q.o[S.L],S.a[S.i],q.fig,'a')}<div class="act"><button id="prev" ${S.i?'':'disabled'}>${t.p}</button>${S.i<14?`<button class="go" id="next">${t.n}</button>`:`<button class="go" id="done">${t.e}</button>`}</div>${S.i===14&&n?`<p class="small" style="margin-top:12px">${t.left}: ${n}</p>`:''}</section></div>`};
+const result=t=>{const r=score(S.a),m=[0,1,2].map(j=>Q.filter((q,i)=>q.k===j&&S.a[i]===q.a).length),mx=Math.max(...m),c=m[0]+m[1]+m[2],one=m.filter(x=>x===mx).length===1;return`<div class="blue res"><div class="wrap">${nav(t)}<p>${t.r}</p><strong>${r[0]}~${r[1]}</strong><p class="verdict">${verdict(t,r,S.g)}</p>${crowd(x=>x>=r[0]&&x<=r[1],S.g,t.my)}<p class="small">${t.rn}</p></div></div><div class="wrap" style="padding-block:36px 64px"><h2>${one?t.best(t.k[m.indexOf(mx)]):`${t.c} ${c}/15`}</h2><p style="margin:8px 0 20px">${one?`${t.c} ${c}/15 · `:''}${t.tm} ${t.ms(S.used/60|0,S.used%60)}</p>${bars(t,m)}<div class="act" style="margin-top:28px"><button class="go" id="copy">${t.cp}</button><button id="det">${S.d?t.hd:t.d}</button><button id="again">${t.a}</button></div>${S.d?`<div class="det">${Q.map((q,i)=>`<article><h3>${i+1}. ${q[S.L]}</h3>${q.x?q.x[S.L]:''}${q.fig?`<div inert>${opts(q.o[S.L],q.a,1,'z')}</div>`:''}<p class="small">${t.y}: ${S.a[i]===null?t.nb:q.fig?S.a[i]+1:q.o[S.L][S.a[i]]} · ${t.an}: ${q.fig?q.a+1:q.o[S.L][q.a]}</p><p>${q['e'+S.L]}</p></article>`).join('')}</div>`:''}</div>`};
+const draw=()=>{const t=T[S.L];document.documentElement.lang=S.L;document.title=t.t;app.innerHTML=S.v==='home'?home(t):S.v==='test'?test(t):result(t);if(S.v==='home')setGuess()};
+const finish=()=>{S.used=Math.min(900,Math.round((Date.now()-S.end)/1000+900));S.v='res';log('finish',{guess:S.g,used:S.used,answers:S.a.map(x=>x===null?0:x+1)});draw();scrollTo(0,0)};
+app.addEventListener('input',e=>{if(e.target.id==='g'){S.g=+e.target.value;setGuess()}});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.a)S.a[S.i]=+d.a;else if(d.q)S.i=+d.q;
+else if(b.id==='lang'){S.L=S.L==='ko'?'en':'ko';try{localStorage.setItem('iq-lang',S.L)}catch{}}
+else if(d.start){S.v='test';S.i=0;S.a.fill(null);S.end=Date.now()+9e5;log('start');scrollTo(0,0)}
+else if(b.id==='prev')S.i--;else if(b.id==='next')S.i++;
+else if(b.id==='done')return finish();
+else if(b.id==='det'){S.d=!S.d;if(S.d)log('detail')}else if(b.id==='again'){S.v='home';S.d=false;run=LIVE&&crypto.randomUUID();scrollTo(0,0)}
+else if(b.id==='copy'){const t=T[S.L];log('copy');Promise.resolve().then(()=>navigator.clipboard.writeText(t.sh(score(S.a),S.g)+(LIVE?' https://kimdoyeop1.github.io/iq/?s=share':''))).then(()=>b.textContent=t.cd,()=>b.textContent=t.cf);return}
+draw();const key=['a','q'].find(k=>d[k]),f=key?app.querySelector(`[data-${key}="${d[key]}"]`):b.id&&$(b.id);f&&f.focus({preventScroll:true})});
+setInterval(()=>{if(S.v!=='test')return;if(Date.now()>=S.end)return finish();$('clock').textContent=clock()},500);
+const hot=window.claude?.hot,boot=s=>{if(s&&s.a)Object.assign(S,s);draw();log('view')};hot?.snapshot?.(()=>S);hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
